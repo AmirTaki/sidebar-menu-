@@ -19,11 +19,12 @@ body{
     left: 20px;
     bottom: 20px;
     background: #4e5bf9;
-    width: 300px;
+    width: 70px;
     border-radius: 10px;
     border-left: 5px solid #4d5bf9;
     box-sizing: initial;
     transition: width .5s;
+    overflow: hidden;
 } 
 
 .navigation ul {
