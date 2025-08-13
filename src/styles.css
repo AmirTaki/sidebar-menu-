@@ -104,9 +104,12 @@ body{
     font-size: 34px;
     display: none;
 }
-.toggle ion-icon.open {
+.toggle ion-icon.open,
+.toggle.active ion-icon.close
+{
     display: block;
 }
-.toggle.active ion-icon.open {
+.toggle.active ion-icon.open,
+.toggle ion-icon.close {
     display: none;
 }
