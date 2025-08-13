@@ -42,3 +42,11 @@ body{
     list-style: none;
     width: 100%;
 }
+.navigation ul li a {
+    position: relative;
+    display: block;
+    word-wrap: 100%;
+    display: flex;
+    text-decoration: none;
+    color : #fff
+}
