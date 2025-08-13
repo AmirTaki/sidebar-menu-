@@ -5,7 +5,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    color: white
 }
 
 body{
@@ -41,6 +40,8 @@ body{
     position: relative;
     list-style: none;
     width: 100%;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
 }
 
 .navigation ul li.active {
@@ -53,6 +54,10 @@ body{
     display: flex;
     text-decoration: none;
     color : #fff
+}
+
+.navigation ul li.active a {
+    color: #333;   
 }
 
 .navigation ul li a .icon {
