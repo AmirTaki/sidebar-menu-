@@ -1,18 +1,25 @@
 const list = document.querySelectorAll(".list")
 
+list.forEach((element) => {
+    element.addEventListener("click", (e) => {
+        list.forEach(item => {
+            item.className = "list"
+        })
+        element.classList.toggle("active")
+    })
 
-// for (let i = 0 ; i < list.length; i++){
+})
+;
+
+
+
+// for(let i = 0; i < list.length ; i++){
 //     list[i].addEventListener("click", (e) => {
-//         list[i].classList.toggle('active')
-//     })   
+//         let j = 0 ;
+//         while ( j < list.length) {
+//             list[j++].className = "list"
+//         }
+        
+//         list[i].classList.toggle("active")
+//     })
 // }
-
-for (let i = 0 ; i < list.length ; i++){
-    list[i].onclick = function () {
-        let j = 0;
-        while ( j  < list.length){
-            list[j++].className = "list"
-        }
-        list[i].className = 'list active'
-    }
-}
