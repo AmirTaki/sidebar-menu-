@@ -104,3 +104,9 @@ body{
     font-size: 34px;
     display: none;
 }
+.toggle ion-icon.open {
+    display: block;
+}
+.toggle.active ion-icon.open {
+    display: none;
+}
