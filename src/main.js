@@ -1,5 +1,5 @@
 const list = document.querySelectorAll(".list")
-
+const menuToggle = document.querySelector(".toggle")
 list.forEach((element) => {
     element.addEventListener("click", (e) => {
         list.forEach(item => {
