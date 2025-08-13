@@ -6,3 +6,10 @@ const list = document.querySelectorAll(".list")
 //         list[i].classList.toggle('active')
 //     })   
 // }
+
+for (let i = 0 ; i < list.length ; i++){
+    list[i].onclick = function () {
+        let j = 0;
+
+    }
+}
