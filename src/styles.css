@@ -90,3 +90,7 @@ body{
     border-radius: 10px;
     cursor: pointer;
 }
+
+.toggle.active {
+    background-color: #ff4d89;;
+}
