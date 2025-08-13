@@ -26,6 +26,9 @@ body{
     transition: width .5s;
     overflow: hidden;
 } 
+.navigation.active {
+    width: 300px;
+}
 
 .navigation ul {
     position: absolute;
