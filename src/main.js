@@ -1,5 +1,7 @@
 const list = document.querySelectorAll(".list")
 const menuToggle = document.querySelector(".toggle")
+const navigation = document.querySelector(".navigation")
+
 list.forEach((element) => {
     element.addEventListener("click", (e) => {
         list.forEach(item => {
@@ -13,6 +15,7 @@ list.forEach((element) => {
 
 menuToggle.addEventListener("click", (e) => {
     menuToggle.classList.toggle('active')
+    navigation.classList.toggle('active')
 })
 
 
