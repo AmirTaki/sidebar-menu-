@@ -54,6 +54,17 @@ body{
     width: 100%;
     background-color: #fff;
 }
+.navigation ul li b:nth-child(1)::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-bottom-right-radius: 20px ;
+    background-color: #4d5bf9;
+    /* background-color: red; */
+}   
 
 .navigation ul li.active {
     background: #fff;
