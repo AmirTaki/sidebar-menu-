@@ -11,6 +11,9 @@ list.forEach((element) => {
 })
 ;
 
+menuToggle.addEventListener("click", (e) => {
+    menuToggle.classList.toggle('active')
+})
 
 
 // for(let i = 0; i < list.length ; i++){
