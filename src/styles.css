@@ -53,6 +53,7 @@ body{
     height: 20px;
     width: 100%;
     background-color: #fff;
+    display:none;
 }
 .navigation ul li b:nth-child(1)::before{
     content: '';
@@ -70,6 +71,7 @@ body{
     height: 20px;
     width: 100%;
     background-color: #fff;
+    display: none;
 }
 .navigation ul li b:nth-child(2)::before{
     content: '';
@@ -81,6 +83,13 @@ body{
     border-top-right-radius: 20px ;
     background-color: #4d5bf9;
 }   
+
+
+.navigation ul li.active  b:nth-child(1),
+.navigation ul li.active  b:nth-child(2){
+    
+    display: block;
+}
 
 .navigation ul li.active {
     background: #fff;
