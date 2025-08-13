@@ -47,6 +47,13 @@ body{
     border-top-left-radius: 20px;
     border-bottom-left-radius: 20px;
 }
+.navigation ul li b:nth-child(1) {
+    position: absolute;
+    top:-20px;
+    height: 20px;
+    width: 100%;
+    background-color: #fff;
+}
 
 .navigation ul li.active {
     background: #fff;
